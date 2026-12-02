@@ -52,12 +52,12 @@ The installation is portable, with imported game files, saves and settings store
 A native Linux build is available from the same [releases page](https://github.com/CaiusCodes/GoldenEye-007-XBLA-PC-Recomp/releases) (`...-linux-x86_64.tar.gz`). It runs without Proton.
 
 1. Extract the download to a folder you can write to.
-2. Run `GoldenEye 007.sh`. On first run it imports the game files from your package (it looks beside the script and in Downloads, or asks you to pick it).
-3. After that, `GoldenEye 007.sh` starts the game straight away.
+2. Run `GoldenEye 007.sh`. On first run its setup window imports the game files from your package (it looks beside the script and in Downloads; otherwise drop the package onto the window or browse for it) and offers the optional extras: start in fullscreen, an application menu entry, 100% game completion.
+3. Press Play. After that, `GoldenEye 007.sh` starts the game straight away.
 
 **Steam Deck:** in desktop mode, import once as above, then in Steam choose **Games → Add a Non-Steam Game to My Library**, browse to `GoldenEye 007.sh` (file type "All files") and add it. Do not set a Proton version for it. It then plays in Game Mode with the Deck's controls.
 
-Requirements: 64-bit Linux with glibc 2.38 or newer (SteamOS 3.6+, current Arch / CachyOS, Fedora 39+, Ubuntu 24.04+), a Vulkan driver and Python 3 for the first import. So far it has only been tested on a Steam Deck OLED. The Windows release also runs under Proton.
+Requirements: 64-bit Linux with glibc 2.38 or newer (SteamOS 3.6+, current Arch / CachyOS, Fedora 39+, Ubuntu 24.04+) and a Vulkan driver. So far it has only been tested on a Steam Deck OLED. The Windows release also runs under Proton.
 
 ## Features
 
